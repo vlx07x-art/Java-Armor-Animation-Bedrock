@@ -3,7 +3,12 @@
   "animations": {
     "animation.player.armor_equip": {
       "loop": false,
-      "animation_length": 0.25
+      "animation_length": 0.25,
+      "bones": {
+        "rightarm": {
+          "rotation": ["-math.sin(query.anim_time * 12) * 25", 0, 0]
+        }
+      }
     }
   }
 }
