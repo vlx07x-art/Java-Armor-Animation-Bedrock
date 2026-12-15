@@ -176,11 +176,12 @@
         "first_person_melee_spear_use": "animation.player.first_person.melee_spear_use",
         "first_person_melee_spear_hold": "animation.player.first_person.melee_spear_hold",
         "first_person_melee_spear_attack": "animation.player.first_person.melee_spear_attack",
-        "first_person_melee_spear_controller": "controller.animation.player.first_person_melee_spear","armor_equip": "animation.player.armor_equip"
+        "first_person_melee_spear_controller": "controller.animation.player.first_person_melee_spear",
         "third_person_melee_spear_use": "animation.humanoid.melee_spear_use",
         "third_person_melee_spear_hold": "animation.humanoid.melee_spear_hold",
         "third_person_melee_spear_attack": "animation.player.melee_spear_attack",
-        "third_person_melee_spear_controller": "controller.animation.player.melee_spear"
+        "third_person_melee_spear_controller": "controller.animation.player.melee_spear",
+        "armor_equip": "animation.player.armor_equip"
       },
       "render_controllers": [
         {
