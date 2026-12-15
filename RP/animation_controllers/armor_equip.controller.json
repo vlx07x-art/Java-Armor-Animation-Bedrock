@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.armor_equip": {
+    "controller.animation.player.armor_equip": {
       "initial_state": "default",
       "states": {
         "default": {
           "transitions": [
             {
-              "equip": "query.property('armor_equip') == 1"
+              "equip": "query.is_first_person"
             }
           ]
         },
@@ -17,7 +17,7 @@
           ],
           "transitions": [
             {
-              "default": "query.property('armor_equip') == 0"
+              "default": "query.any_animation_finished"
             }
           ]
         }
