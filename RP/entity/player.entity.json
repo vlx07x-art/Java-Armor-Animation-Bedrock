@@ -181,7 +181,8 @@
         "third_person_melee_spear_hold": "animation.humanoid.melee_spear_hold",
         "third_person_melee_spear_attack": "animation.player.melee_spear_attack",
         "third_person_melee_spear_controller": "controller.animation.player.melee_spear",
-        "armor_equip": "animation.player.armor_equip"
+        "armor_equip": "animation.player.armor_equip",
+        "armor_equip_controller": "controller.animation.player.armor_equip"
       },
       "render_controllers": [
         {
