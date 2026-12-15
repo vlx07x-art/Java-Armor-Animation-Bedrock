@@ -1,3 +1,4 @@
+
 {
   "format_version": "1.10.0",
   "animation_controllers": {
@@ -5,20 +6,8 @@
       "initial_state": "default",
       "states": {
         "default": {
-          "transitions": [
-            {
-              "equip": "query.is_first_person"
-            }
-          ]
-        },
-        "equip": {
           "animations": [
             "armor_equip"
-          ],
-          "transitions": [
-            {
-              "default": "query.any_animation_finished"
-            }
           ]
         }
       }
