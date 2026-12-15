@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.armor_equip": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "equip": "query.property('armor_equip') == 1"
+            }
+          ]
+        },
+        "equip": {
+          "animations": [
+            "armor_equip"
+          ],
+          "transitions": [
+            {
+              "default": "query.property('armor_equip') == 0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
