@@ -19,7 +19,7 @@
       "language": "javascript",
       "uuid": "e75b0a64-bd89-4f35-d376-c0ab56e8f945",
       "version": [1, 0, 0],
-      "entry": "scripts/main.js"
+      "entry": "scripts/armor_equip.js"
     }
   ],
   "dependencies": [
