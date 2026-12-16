@@ -96,7 +96,8 @@
           "};"
         ],
         "animate": [
-          "root"
+          "root",
+          "armor_equip_controller"
         ],
         "variables": {
           "variable.fp_melee_spear_use_attachable_rotation_z": "public",
